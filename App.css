@@ -1,0 +1,114 @@
+/* Reset */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body, #root { height: 100%; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: #f7f9fb;
+  color: #111;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.5;
+}
+
+/* App layout */
+.App {
+  max-width: 1100px;
+  margin: 24px auto;
+  padding: 20px;
+}
+
+/* Top navigation */
+.topmenu {
+  display: flex;
+  gap: 8px;
+  list-style: none;
+  background: #6b6b6b;
+  padding: 6px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+}
+.topmenu li { }
+.topmenu a {
+  display: inline-block;
+  padding: 10px 14px;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: background .15s ease;
+}
+.topmenu a:hover { background: rgba(255,255,255,0.08); }
+.topmenu a.active { background: #008CBA; color: #fff; }
+
+/* Header / content blocks */
+.header {
+  background-color: #0505f9;
+  color: #fff;
+  padding: 18px;
+  text-align: center;
+  border-radius: 6px;
+  margin-bottom: 18px;
+}
+.column.content {
+  background: #fff;
+  padding: 18px;
+  border-radius: 6px;
+  box-shadow: 0 6px 18px rgba(20,20,40,0.04);
+}
+
+/* Footer / marquee area */
+.footer {
+  margin-top: 18px;
+  padding: 10px 12px;
+  background: linear-gradient(90deg,#eef6fb,#f6f9fc);
+  border-radius: 6px;
+  text-align: center;
+  color: #333;
+  font-size: 14px;
+}
+
+/* Images */
+.image img { max-width: 100%; height: auto; display: block; }
+
+/* Forms, selects and inputs */
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+  padding: 8px 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  width: 100%;
+  max-width: 360px;
+  background: #fff;
+  margin-top: 8px;
+  margin-bottom: 12px;
+}
+.gender-group input[type="radio"] { margin-left: 8px; margin-right: 6px; }
+
+input[type="submit"],
+input[type="reset"],
+button {
+  background: #008CBA;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-right: 8px;
+}
+input[type="submit"]:hover,
+input[type="reset"]:hover,
+button:hover { background: #006f94; }
+
+/* Small helpers */
+.country-select { margin: 18px 0; }
+.asia-page, .africa-page { padding: 12px; }
+
+/* Responsive */
+@media (max-width: 700px) {
+  .App { padding: 12px; margin: 12px; }
+  .topmenu { flex-wrap: wrap; gap: 6px; }
+  input[type="text"], select, textarea { max-width: 100%; }
+}
